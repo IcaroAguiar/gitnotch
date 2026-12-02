@@ -7,13 +7,13 @@ rust-version = "1.98.1"
 license = "MIT"
 
 [build-dependencies]
-tauri-build = { version = "=2.6.3", features = [] }
+tauri-build = { version = "=2.7.6", features = [] }
 
 [dependencies]
 serde = { version = "=1.0.229", features = ["derive"] }
 serde_json = { version = "=1.0.151" }
-tauri = { version = "=2.11.5", features = ["macos-private-api"] }
-tauri-plugin-dialog = "=2.7.3"
+tauri = { version = "=2.12.7", features = ["macos-private-api"] }
+tauri-plugin-dialog = "=2.8.4"
 
 [target.'cfg(target_os = "macos")'.dependencies]
 objc2 = "=0.6.4"
@@ -38,4 +38,4 @@ objc2-foundation = { version = "=0.3.2", default-features = false, features = ["
 objc2-quartz-core = { version = "=0.3.2", default-features = false, features = ["CAMediaTimingFunction"] }
 
 [dev-dependencies]
-tauri = { version = "=2.11.5", features = ["test"] }
+tauri = { version = "=2.12.7", features = ["test"] }
