@@ -1,7 +1,7 @@
 # Validação das ferramentas de build e lint
 
 Base: `9a54e81`. Código verificado: `dd7e790`; os commits seguintes alteram só este registro.
-Ambiente: macOS/Apple Silicon, Node 24.22.3 (`/opt/homebrew/opt/node@24/bin/node`), pnpm 10.32.1 e Rust/Cargo 1.98.1. `.node-version` indica 22.23.2 e `package.json` declara `engines.node >=22.12.0 <23`, o que gera aviso de engine sob Node 24.
+Ambiente: macOS/Apple Silicon, Node 24.22.3 (`/opt/homebrew/opt/node@24/bin/node`), pnpm 10.32.1 e Rust/Cargo 1.98.1. `.node-version` indica 22.23.2 e `package.json` declara `engines.node >=22.12.0 <23` (Node 22 não está instalado localmente; a CI executa sob `.node-version`, e o ambiente local emitiu aviso de engine sob Node 24).
 
 ## Escopo
 
@@ -18,6 +18,7 @@ Com Node 24.22.3, pnpm 10.32.1 e Rust 1.98.1 no PATH, a partir da raiz:
 
 | Comando | Resultado |
 |---|---|
+| `heavy pnpm install --frozen-lockfile` | Passou; lockfile consistente e sem alterações pendentes |
 | `heavy pnpm check` (`lint`, `typecheck`, `test`) | Passou; `biome check .` (2.6.9) verificou 15 arquivos com 13 avisos `noDescendingSpecificity` em `src/styles.css` (nenhum erro; aumento em relação aos 2 avisos da 2.6.8 decorrente apenas da nova versão do Biome, sem alteração em `src/styles.css`), `tsc --noEmit` limpo e 8 testes passaram sem skips |
 | `heavy pnpm build` | Passou; 23 módulos, assets estáticos em `dist/` |
 | `heavy pnpm rust:check` | Passou; `cargo fmt --check`, `cargo clippy --locked --all-targets -- -D warnings` e 66 testes Rust sem falhas ou skips |
@@ -25,4 +26,4 @@ Com Node 24.22.3, pnpm 10.32.1 e Rust 1.98.1 no PATH, a partir da raiz:
 
 ## Limites
 
-Não houve execução da janela nativa em runtime (abertura da fita e seletor de pastas via `tauri-plugin-dialog`) nem validação em Windows ou Linux (incluindo a compatibilidade de `webkit2gtk` 3.1.0 / `gtk` 0.19.0 no ambiente Linux da CI).
+Não houve execução da janela nativa em runtime (abrir o `.app` no macOS com pasta sintética, expandir a fita e testar seleção e cancelamento no seletor de pastas via `tauri-plugin-dialog`), execução local sob Node 22.23.2 nem validação em Windows ou Linux (incluindo `webkit2gtk` 3.1.0 / `gtk` 0.19.0 no ambiente Linux da CI).
