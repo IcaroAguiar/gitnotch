@@ -8,13 +8,13 @@ As versões abaixo são as resolvidas para o aplicativo. Consulte os lockfiles p
 | React e React DOM | 19.3.1 | MIT | Interface |
 | Tauri | 2.13.0 | MIT ou Apache-2.0 | Janela e runtime nativo |
 | tauri-build | 2.8.0 | MIT ou Apache-2.0 | Build Rust |
-| Tauri CLI | 2.13.0 | MIT ou Apache-2.0 | Ferramenta de build |
-| Vite | 8.4.2 | MIT | Build frontend |
+| Tauri CLI | 2.13.1 | MIT ou Apache-2.0 | Ferramenta de build |
+| Vite | 8.4.4 | MIT | Build frontend |
 | Plugin React do Vite | 6.3.1 | MIT | Build frontend |
 | TypeScript | 7.0.2 | Apache-2.0 | Verificação de tipos |
-| Biome | 2.6.10 | MIT ou Apache-2.0 | Lint e formatação |
+| Biome | 2.6.11 | MIT ou Apache-2.0 | Lint e formatação |
 | Tipos Node | 22.20.1 | MIT | Desenvolvimento |
-| Tipos React | 19.3.3 | MIT | Desenvolvimento |
+| Tipos React | 19.3.4 | MIT | Desenvolvimento |
 | Tipos React DOM | 19.3.0 | MIT | Desenvolvimento |
 | serde | 1.0.229 | MIT ou Apache-2.0 | Serialização de tipos e modelos de domínio |
 | serde_json | 1.0.151 | MIT ou Apache-2.0 | Serialização de dados para IPC |
