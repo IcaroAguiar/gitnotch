@@ -9,10 +9,10 @@ As versões abaixo são as resolvidas para o aplicativo. Consulte os lockfiles p
 | Tauri | 2.13.0 | MIT ou Apache-2.0 | Janela e runtime nativo |
 | tauri-build | 2.8.0 | MIT ou Apache-2.0 | Build Rust |
 | Tauri CLI | 2.13.1 | MIT ou Apache-2.0 | Ferramenta de build |
-| Vite | 8.4.4 | MIT | Build frontend |
-| Plugin React do Vite | 6.3.1 | MIT | Build frontend |
-| TypeScript | 7.0.2 | Apache-2.0 | Verificação de tipos |
-| Biome | 2.6.11 | MIT ou Apache-2.0 | Lint e formatação |
+| Vite | 8.4.5 | MIT | Build frontend |
+| Plugin React do Vite | 6.4.0 | MIT | Build frontend |
+| TypeScript | 7.1.2 | Apache-2.0 | Verificação de tipos |
+| Biome | 2.6.12 | MIT ou Apache-2.0 | Lint e formatação |
 | Tipos Node | 22.20.1 | MIT | Desenvolvimento |
 | Tipos React | 19.3.4 | MIT | Desenvolvimento |
 | Tipos React DOM | 19.3.0 | MIT | Desenvolvimento |
